@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto clip for OBS</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Auto clip for OBS</h1>
+      <p>OBS saves your best moments while you stream: when chat goes wild, or when a viewer types a word.</p>
+    </header>
+
+    <form id="settings">
+      <label>Twitch channel<input id="channel" maxlength="80" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+      <label>OBS server password<input id="password" type="password" maxlength="200" autocomplete="off"></label>
+      <label>Save when chat jumps<select id="level">
+        <option value="normal">For good moments</option>
+        <option value="high">For small ones too</option>
+        <option value="low">Only for the biggest</option>
+        <option value="off">Never, only by chat word</option>
+      </select></label>
+      <label>OBS port<input id="port" inputmode="numeric" value="4455" maxlength="5"></label>
+      <label>Chat word<input id="word" value="!replay" maxlength="30" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+      <label>Who may use it<select id="who"><option value="all">Everyone</option><option value="mods">You and your mods</option></select></label>
+      <button class="main wide">Start</button>
+      <p class="wide" id="message" role="status"></p>
+    </form>
+
+    <div id="live" hidden>
+      <dl aria-live="polite">
+        <dt>OBS</dt><dd id="obs"></dd>
+        <dt>Twitch chat</dt><dd id="chat"></dd>
+      </dl>
+      <div class="row">
+        <button class="main" type="button" id="now">Save one now</button>
+        <button type="button" id="stop">Stop</button>
+      </div>
+      <ul id="log"></ul>
+    </div>
+  </main>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
