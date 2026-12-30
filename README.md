@@ -1,6 +1,6 @@
-# Auto clip for OBS
+# Auto clip for OBS: a free Twitch auto clipper
 
-Makes OBS clip by itself: it saves your replay buffer when your Twitch chat goes wild, or when somebody types `!replay`. Free, MIT, one small page, no plugin, no login.
+Makes OBS clip by itself while you are live: it saves your replay buffer when your Twitch chat goes wild, or when somebody types `!replay`. Free, MIT, one small page, no plugin, no login.
 
 ![Chat goes wild, and the panel saves a replay](demo.gif)
 
